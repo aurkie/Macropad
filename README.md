@@ -20,5 +20,6 @@ Bill of Materials:
 ### Images
 Schematic            |  PCB         |   Case+PCB
 :-------------------------:|:-------------------------:|:-------------------------:|
-<img width="1227" height="858" alt="Capture d&#39;écran 2025-12-01 174559" src="https://github.com/aurkie/Macropad/blob/main/PCB/SCHEMATIC.png?raw=true" /> | <img width="528" height="755" alt="image" src="https://github.com/user-attachments/assets/1d351b04-59bd-4c7d-9fcc-f1c174310091" /> | <img width="867" height="622" alt="Capture d&#39;écran 2025-12-01 174628" src="[https://github.com/user-attachments/assets/51f9b64f-249f-4de0-9939-d87b3bde268e](https://github.com/aurkie/Macropad/blob/main/CADfiles/IMAGES/CASE+PCB.png?raw=true)" />
+<img width="1227" height="858" alt="Capture d&#39;écran 2025-12-01 174559" src="https://github.com/aurkie/Macropad/blob/main/PCB/SCHEMATIC.png?raw=true" /> | <img width="528" height="755" alt="image" src="https://github.com/user-attachments/assets/1d351b04-59bd-4c7d-9fcc-f1c174310091" /> | <img width="867" height="622" alt="Capture d&#39;écran 2025-12-01 174628" src="https://github.com/user-attachments/assets/51f9b64f-249f-4de0-9939-d87b3bde268e" />
 
+https://github.com/aurkie/Macropad/blob/main/CADfiles/IMAGES/CASE+PCB.png?raw=true
