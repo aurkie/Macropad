@@ -1,5 +1,8 @@
 # Aurick's Macropad (First Hackclub Project!)
 
+![Macropad](https://raw.githubusercontent.com/aurkie/Macropad/main/CADfiles/IMAGES/FULL.png)
+
+
 ### Purpose
 
 Deriving from exploring classes at school involving CAD, I developed a strong passion as I really enjoyed the aspects of CAD as a whole, I loved designing and the rewarding feeling at the end of completing a project knowing that I designed that was amazing to me. I discovered Hackclub not too long ago and I thought starting with a macropad project would be perfect for learning the basics of new applications: KiCAD, Fusion360 and VSCode. My macropad consists of 9 keys, I always find myself utilising programmed tasks for my computer to complete on it's own so I can proceed with other things while away from my device, so I thought a macropad would prove useful as I could have a seperate pad just for my keybinds. I decided on 9 keys as I may need extra and it will come in handy in the future.
